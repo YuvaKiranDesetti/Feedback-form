@@ -1,0 +1,56 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which React hook is used for managing state in a function component?",
+      "options": [
+        "useEffect",
+        "useState",
+        "useMemo",
+        "useRef"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 2,
+      "question": "Which hook would you use to perform side effects like data fetching?",
+      "options": [
+        "useState",
+        "useEffect",
+        "useMemo",
+        "useContext"
+      ],
+      "correctIndex": 1
+    },
+    {
+      "id": 3,
+      "question": "Which hook can be used to memoize expensive calculations?",
+      "options": [
+        "useState",
+        "useEffect",
+        "useMemo",
+        "useReducer"
+      ],
+      "correctIndex": 2
+    }
+  ],
+  "results": [],
+  "feedback": [
+    {
+      "id": "1",
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com",
+      "rating": 4,
+      "comments": "Great app, very easy to use!",
+      "createdAt": "2025-12-10T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Priya Singh",
+      "email": "priya.singh@example.com",
+      "rating": 5,
+      "comments": "Loved the new design and theme!",
+      "createdAt": "2025-12-10T11:00:00.000Z"
+    }
+  ]
+}
